@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="cyberGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#050505" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#cyberGrad)" stroke-width="2" stroke-opacity="0.7" />
+  <path d="M18 19H30C38.2843 19 45 25.7157 45 34C45 42.2843 38.2843 49 30 49H18V19Z" stroke="url(#cyberGrad)" stroke-width="3.5" stroke-linejoin="round" />
+  <path d="M26 27H30C33.866 27 37 30.134 37 34C37 37.866 33.866 41 30 41H26V27Z" fill="url(#cyberGrad)" fill-opacity="0.3" />
+  <circle cx="48" cy="18" r="3" fill="#A855F7" />
+</svg>
